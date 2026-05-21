@@ -1,0 +1,6 @@
+{
+  "name": "MetroPro",
+  "description": "Logiciel de métré, estimation de coûts et sous-détails de prix (SDPU) pour ingénieurs du bâtiment et des travaux publics (BTP).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
